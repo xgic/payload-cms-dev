@@ -34,7 +34,7 @@ jobs:
       #    Pinned to release commit SHA for supply-chain security (best practice).
       #    Update the SHA periodically via Dependabot.
       - name: Run ShellCheck via reviewdog (warnings fail + PR annotations)
-        uses: reviewdog/action-shellcheck@0722bbdb0d47f04c1b53b8734d2422ac63a45ec6 # v1.32.1
+        uses: reviewdog/action-shellcheck@39385a63cdff3dd57980aa2de7b02d88b9c5a2c8 # v1.36.0
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
           reporter: github-pr-review
